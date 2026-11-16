@@ -95,7 +95,7 @@ The tool adds up points, and more than 0 points means "Trade it in".
 ### Updating the data
 - **Add a model:** add `Model:segment` to its brand's `m:` list in `BRANDS`. To adjust one model's value, add a factor, e.g. `4Runner:msuv:1.3`.
 - **Use a researched range:** add a row to `OVERRIDES`. It replaces the formula for that model.
-- **Refresh every year:** the reference values are for 2018 cars priced in 2026. Each year, re-check a few `OVERRIDES` against KBB or Edmunds and nudge the `SEGMENTS` base values to match.
+- **Refresh every year:** the reference values are for 2018 cars priced in 2026. Each year, re-check a few `OVERRIDES` against current market values (only sources the attorney has cleared) and nudge the `SEGMENTS` base values to match.
 
 ## 3. Sending results (leads)
 
@@ -261,7 +261,7 @@ The result page includes a disclaimer written with New Jersey in mind:
 4. **Confirm the layout CSS** is saved, and the footer stays clear at every step on desktop and phone.
 5. **Resolve the Squarespace plan question** before re-saving the embed.
 6. **Attorney review** of the disclaimer and privacy wording (section 6).
-7. **Spot-check values** for the 5–10 cars your customers drive most, against KBB or Edmunds trade-in values.
+7. **Spot-check values** for the 5–10 cars your customers drive most, against current trade-in values (only sources the attorney has cleared).
 8. **Run the live-page tests** (section 5 and section 7 checklists) on a phone, a foldable if available, and a desktop, in a private window.
 9. **Go live.** Add it to the menu, turn search visibility back on, and link it from `/calculator`, Google Business Profile, social posts and QR codes.
 10. **After launch.** Check that leads arrive weekly for the first month. Refresh the reference values once a year (section 2).
